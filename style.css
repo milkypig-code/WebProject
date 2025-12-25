@@ -1,0 +1,46 @@
+/* style.css */
+
+/* Thanh line màu xanh trên cùng */
+.green-line {
+  height: 5px;
+  background-color: #00704a; /* Mã màu xanh chuẩn của Starbucks */
+  width: 100%;
+  display: block;
+}
+
+/* Tùy chỉnh Slider */
+#carouselExampleControls {
+  width: 100%;
+  max-width: 1200px; /* Giới hạn chiều rộng trên màn hình lớn */
+  margin: 0 auto;
+}
+
+/* Hình ảnh trong phần 3 cột nội dung */
+.menu-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* Đảm bảo ảnh không bị méo */
+  border-radius: 50%; /* Bo tròn ảnh thành hình tròn */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Đổ bóng nhẹ */
+  transition: transform 0.3s ease;
+}
+
+.menu-img:hover {
+  transform: scale(1.05); /* Hiệu ứng phóng to nhẹ khi di chuột */
+}
+
+/* Tùy chỉnh Footer */
+.footer-custom {
+  background-color: #dbe4eb !important; /* Màu nền nhẹ nhàng */
+  border-top: 1px solid #ccc;
+}
+
+.footer-custom h5 {
+  color: #00704a;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.text-justify {
+  text-align: justify;
+}

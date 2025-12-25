@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starbucks</title>
+    <link rel="icon" href="img/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="green-line"></div>
+    <div class="container">
+      <nav class="navbar navbar-expand-md navbar-light">
+        <a class="navbar-brand" href="#">
+          <img
+            src="img/logo.png"
+            alt="Starbucks Logo"
+            width="60"
+            height="60"
+            class="d-inline-block align-top"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"
+                >Trang chủ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Giới thiệu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sản phẩm</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Liên hệ</a>
+            </li>
+          </ul>
+          <form class="d-flex ms-auto">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Tìm kiếm"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Tìm kiếm
+            </button>
+          </form>
+        </div>
+      </nav>
+    </div>
+
+    <div
+      id="carouselExampleControls"
+      class="carousel slide mt-4"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner rounded-3">
+        <div class="carousel-item active">
+          <img src="img/1.jpg" class="d-block w-100" alt="Banner 1" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/2.jpg" class="d-block w-100" alt="Banner 2" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/3.jpg" class="d-block w-100" alt="Banner 3" />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleControls"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleControls"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <main class="container my-5">
+      <div class="text-center mb-5">
+        <h1>CÀ PHÊ ESPRESSO CỦA CHÚNG TÔI, LATTE CỦA BẠN</h1>
+        <p class="lead">
+          Cà phê espresso đậm vị và bốc hơi sữa - ngon tuyệt hảo khi thưởng thức
+          riêng hay khi thêm đường.
+        </p>
+      </div>
+
+      <div class="noi-dung-3-cot">
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <img src="img/menu1.webp" alt="Cà phê" class="img-fluid menu-img" />
+            <h3 class="mt-3">Hơn cả Cà phê</h3>
+            <p>
+              Chúng tôi là những nhà cung cấp nhiệt tình về cà phê và mọi thứ
+              khác đi kèm với trải nghiệm bổ ích tại quán cà phê. Chúng tôi cũng
+              cung cấp cơ hội lựa chọn các loại chè Tazo® hảo hạng.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <img
+              src="img/menu2.webp"
+              alt="Cộng đồng"
+              class="img-fluid menu-img"
+            />
+            <h3 class="mt-3">Sự công nhận</h3>
+            <p>
+              Mọi người đến Starbucks để trò chuyện, họp mặt hoặc làm việc.
+              Chúng tôi là địa điểm tụ họp cho tình hàng xóm, một phần của công
+              việc hàng ngày.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <img
+              src="img/menu3.webp"
+              alt="Cam kết"
+              class="img-fluid menu-img"
+            />
+            <h3 class="mt-3">Điều cốt lõi</h3>
+            <p>
+              Tại sao họ chỉ muốn dùng cà phê Starbucks? Vì họ biết họ có thể
+              tin tưởng vào dịch vụ chân thật, một không gian hấp dẫn và một cốc
+              cà phê tuyệt vời.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mission-section mt-5">
+        <h2 class="text-center mb-4">Tuyên bố về Sứ mệnh Starbucks</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img
+              src="img/about1.jpg"
+              alt="Về Starbucks"
+              class="img-fluid rounded shadow-sm"
+            />
+          </div>
+          <div class="col-md-6 mt-4 mt-md-0">
+            <h3>Di sản</h3>
+            <p class="fs-5">
+              Sứ mệnh của chúng tôi: khơi nguồn cảm hứng và nuôi dưỡng tinh thần
+              con người – một người, một cốc cà phê và một tình hàng xóm vào một
+              thời điểm. Chúng tôi say mê tìm nguồn cung ứng cà phê hạt ngon
+              nhất theo cách có đạo đức.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="commitment-section mt-5">
+        <h2 class="mb-3">
+          Chúng tôi thực hiện sứ mệnh này <br />bằng cam kết:
+        </h2>
+        <div class="row">
+          <div class="col-md-6">
+            <ul class="list-unstyled">
+              <li>• Phát triển các giải pháp sáng kiến và linh hoạt.</li>
+              <li>• Phấn đấu mua, bán sản phẩm thân thiện với môi trường.</li>
+              <li>• Nhận thấy trách nhiệm về tài chính là cần thiết.</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <ul class="list-unstyled">
+              <li>• Đưa trách nhiệm về môi trường thành giá trị cốt lõi.</li>
+              <li>• Đo và theo dõi tiến độ của chúng tôi cho từng dự án.</li>
+              <li>• Khuyến khích tất cả cộng sự tham gia vào sứ mệnh.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer mt-auto py-5 bg-light footer-custom">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5>Về chúng tôi</h5>
+            <p class="small text-justify">
+              Mỗi ngày, chúng tôi đi làm với hi vọng thực hiện hai việc: chia sẻ
+              ly cà phê tuyệt vời với bạn bè và giúp cho thế giới hoàn thiện hơn
+              một chút.
+            </p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Liên hệ</h5>
+            <ul class="list-unstyled small">
+              <li>Địa chỉ: 50 Bạch Đằng, Hòa Thuận Đông, Hải Châu, Đà Nẵng</li>
+              <li>Điện thoại: 0236 3566 839</li>
+              <li>Website: <a href="https://starbucks.vn/">starbucks.vn</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Tin tức</h5>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="#" class="text-decoration-none text-dark"
+                  >• Khuyến mãi mùa hè</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-dark"
+                  >• Món mới trong tuần</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-dark"
+                  >• Tuyển dụng Barista</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center mt-4 border-top pt-3">
+          <span class="text-muted">© 2025 by Thanh</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
